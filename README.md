@@ -6,10 +6,9 @@
 <b>**in general kenobis voice**</b></h2>
 <p align="center"><img src="https://github.com/Aveiro11/Aveiro11/assets/74791612/74e0fffb-4994-4b1b-aeaa-97b6fbb113e3">Welcome to my GitHub!</p>
 <p align="center">
-    <b>Assalamualaikum to whoever visting my Profile!</b><br><br>
+    <b>Hej!!!</b><br><br>
     <i>
         I'm Adib Wahid Bin Quader.<br>
-        <s>Or Adib Wahid in short if that long name hurts your jaw.</s><br>
         Currently trying to stay on track with Machine Learning and Natural Language Processing.<br>
         An amateur who's got a long way ahead.<br>
     </i><br>
@@ -63,7 +62,7 @@
 </details>
 </p>
 <p align="center">
-    <b>Arigato and Jaa Ne!</b><br><br>
+    <b>Jaa Ne!</b><br><br>
     <img src="https://github.com/Aveiro11/Aveiro11/assets/74791612/47a9349f-519a-4d65-8c0a-c66cfcebbb0d">
     </p>
  
